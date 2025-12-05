@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Score Tennis</title>
+
+  <!-- Fuente deportiva -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="contenedor1">
+
+    <div class="jugador1">
+      <p id="puntosJugador1">0</p>
+      <div class="info-inferior">
+        <p id="juegosJugador1">0</p>
+      </div>
+    </div>
+
+    <div class="jugador2">
+      <p id="puntosJugador2">0</p>
+      <div class="info-inferior">
+        <p id="juegosJugador2">0</p>
+      </div>
+    </div>
+
+    <div>
+      <button id="historial">i</button>
+    </div>
+
+  </div>
+
+  <!-- Modal (ventana emergente) -->
+  <div id="modal">
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Set 1</th>
+          <th>Set 2</th>
+          <th>Set 3</th>
+          <th>Set 4</th>
+          <th>Set 5</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Azul</td>
+          <td id="jugador1Set1">—</td>
+          <td id="jugador1Set2">—</td>
+          <td id="jugador1Set3">—</td>
+          <td id="jugador1Set4">—</td>
+          <td id="jugador1Set5">—</td>
+        </tr>
+        <tr>
+          <td>Rojo</td>
+          <td id="jugador2Set1">—</td>
+          <td id="jugador2Set2">—</td>
+          <td id="jugador2Set3">—</td>
+          <td id="jugador2Set4">—</td>
+          <td id="jugador2Set5">—</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <script src="code.js"></script>
+</body>
+</html>

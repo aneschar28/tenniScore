@@ -1,0 +1,147 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0A0A0A; /* negro suave */
+    color: #fff;
+    font-family: 'Anton', sans-serif; /* fuente deportiva */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal */
+.contenedor1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    height: 90%;
+}
+
+/* Jugadores */
+.jugador1,
+.jugador2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Puntos principales */
+#puntosJugador1,
+#puntosJugador2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    width: 40vw;
+    height: 80vh;
+    font-size: 20vw;     
+    font-weight: bold;
+    margin: 0;
+    color: #fff;
+}
+
+/* Colores deportivos */
+#puntosJugador1 {
+    background-color: #1E88E5; /* azul */
+}
+
+#puntosJugador2 {
+    background-color: #E53935; /* rojo */
+}
+
+/* Juegos inferiores */
+.info-inferior p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    background-color: #212121; /* gris oscuro moderno */
+    font-size: 4vw; 
+    margin: 10px;
+    padding: 15px;
+    width: 70px;
+    color: #fff;
+}
+
+.info-inferior {
+    width: 70%;
+}
+
+/* alineación */
+.jugador1 .info-inferior {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.jugador2 .info-inferior {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    background-color: #212121; /* gris oscuro moderno */
+    font-size: 4vw; 
+    margin: 10px;
+    padding: 15px;
+    width: 70px;
+    color: #fff;
+}
+
+#score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    background-color: #e53835; /* gris oscuro moderno */
+    font-size: 4vw; 
+    margin: 10px;
+    padding: 15px;
+    width: 70px;
+    color: #fff;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px); /* efecto de desenfoque */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  font-size: 4vw;
+}
+
+table{
+    background: linear-gradient(to right,#1e88e5c8, #e53835c8);
+    border-radius: 20px;
+    padding:20px;
+
+}
+
+td {
+
+    text-align: center;
+    vertical-align: middle;
+    
+
+}
+
+th{
+
+  padding: 6px;  
+
+}
